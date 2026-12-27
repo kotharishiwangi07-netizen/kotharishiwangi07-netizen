@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Shiwangi Kothari
 
-<!--
-**kotharishiwangi07-netizen/kotharishiwangi07-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BCA Artificial Intelligence & Data Science Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🌱 Learning C, Python, SQL and HTML
+- 💻 Interested in Software Development and Data Science
+- 📚 Building projects and improving my coding skills
+- 🍽️ Smart Canteen Management System
+- 🚌 Bus Pass Management System
+- 📫 Email: kotharishiwangi07@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+C | Python | SQL | HTML | MySQL | Git | GitHub | VS Code
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kotharishiwangi07-netizen&show_icons=true&theme=tokyonight)
+
+✨ Learning | Building | Growing ✨
